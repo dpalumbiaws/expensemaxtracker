@@ -1,7 +1,8 @@
 {
-  "name": "expensetracker",
+  "name": "expensemaxtracker",
   "version": "1.0.0",
   "main": "index.js",
+  "author": "Dennis Palumbi",
   "scripts": {
     "start": "expo start",
     "android": "expo start --android",
